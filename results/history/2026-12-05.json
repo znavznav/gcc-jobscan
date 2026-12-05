@@ -1,0 +1,90 @@
+{
+ "run_date": "2026-12-05",
+ "generated_at": "2026-12-05T09:43:20.529916+00:00",
+ "raw_jobs_seen": 3412,
+ "new_candidates": 3,
+ "excluded": [
+  {
+   "title": "Enterprise Account Manager Strategic Accounts Saudi Nationals",
+   "employer": "Sabbar",
+   "url": "https://sabbar.com/en/jobs/c-riyadh-r-enterprise-account-manager-strategic-accounts-saudi-nationals/id-dce9e20b-1dbb-42a2-a0cb-a0bc63126636",
+   "why": "Saudi Nationals"
+  },
+  {
+   "title": "Planning and Development Manager",
+   "employer": "Sabbar",
+   "url": "https://sabbar.com/en/jobs/c-jeddah-r-planning-and-development-manager/id-820c468c-3fbb-4934-925c-220eeb8599e6",
+   "why": "For Saudis Only"
+  }
+ ],
+ "candidates": [
+  {
+   "title": "Director, Portfolio Manager (HQLA)",
+   "location": "Abu Dhabi, United Arab Emirates, AE",
+   "url": "https://ehjd.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/fabCareers/job/609",
+   "posted": "2026-12-04",
+   "detail_api": "https://ehjd.fa.em2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%22609%22,siteNumber=fabCareers",
+   "employer": "First Abu Dhabi Bank (FAB) - KSA",
+   "country": "Saudi Arabia",
+   "sector": "foreign_bank_branch",
+   "islamic": false,
+   "global_employer": true,
+   "key": "b08ea86ce24d541d",
+   "score": 3,
+   "posted_iso": "2026-12-04",
+   "posted_raw": "2026-12-04",
+   "first_seen": "2026-12-05",
+   "nationals_only": false,
+   "nationals_match": null,
+   "arabic_mandatory": false,
+   "arabic_match": null,
+   "detail_ok": true,
+   "excerpt": "<p style=\"font-family: Calibri; font-size: 11pt; margin: 0in;\"><strong>JOB SUMMARY / INTRODUCTION</strong></p><p style=\"font-family: Calibri; font-size: 11pt; margin: 0in;\">&nbsp;</p><p style=\"font-family: Calibri; font-size: 11pt; margin: 0in;\">Develop, manage, and optimize money market, smart cash, and High-Quality Liquid Asset (HQLA) portfolios aligned with client mandates, liquidity objectives, and internal investment views. Translate strategic and tactical views into actionable portfolio positioning across short-duration fixed income, cash and liquidity instruments, calibrated to HQLA eligibility, LCR, RWA, duration and risk constraints. Collaborate with research, treasury, and risk teams to refine relative value and security selection and ensure alignment between top-down and bottom-up investment processes. Execute portfolio decisions while adhering to investment guidelines, risk parameters, and performance targets, operating within an augmented operating model in which FAB retains full ownership of assets, operations, and regulatory accountability.</p><p style=\"font-family: Calibri; font-size: 11pt; margin: 0in;\">&nbsp;</p><p style=\"font-family: Calibri; font-size: 11pt; margin: 0in;\"><strong>KEY RESPONSIBILITIES</strong></p><p style=\"font-family: Calibri; font-size: 11pt; margin: 0in;\">&nbsp;</p><ul type=\"disc\" style=\"direction: ltr; list-style-type: disc; margin-bottom: 0in; margin-top: 0in; unicode-bidi: embed;\"><li style=\"margin-bottom: 0px; margin-top: 0px; vertic"
+  },
+  {
+   "title": "Director - Private Banking",
+   "location": "United Arab Emirates, AE",
+   "url": "https://fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/66086",
+   "posted": "2026-12-04",
+   "detail_api": "https://fa-evlo-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%2266086%22,siteNumber=CX_2",
+   "employer": "Emirates Islamic",
+   "country": "UAE",
+   "sector": "islamic_bank",
+   "islamic": true,
+   "global_employer": false,
+   "key": "2d35aa9aab47cc56",
+   "score": 1,
+   "posted_iso": "2026-12-04",
+   "posted_raw": "2026-12-04",
+   "first_seen": "2026-12-05",
+   "nationals_only": false,
+   "nationals_match": null,
+   "arabic_mandatory": false,
+   "arabic_match": null,
+   "detail_ok": true,
+   "excerpt": "<p style=\"line-height: 115%; margin-bottom: 0in; text-align: justify;\"><span>The Emirates Islamic Wealth Management unit focuses on developing and managing tailored wealth solutions for High-Net-Worth Individuals. The unit offers a diversified range of Shariah-compliant investment products across multiple asset classes, including Sukuk, funds, equities, and structured products.&nbsp;</span></p> <ul style=\"list-style-type: disc;\"><li class=\"ortl-align-justify\"><p style=\"line-height: 115%; margin-bottom: 0in; text-align: justify;\"><span>Bachelor’s or master’s degree in finance or a related field.</span></p></li><li class=\"ortl-align-justify\"><p style=\"line-height: 115%; margin-bottom: 0in; text-align: justify;\"><span>Professional qualifications in a relevant financial or investment discipline.</span></p></li><li class=\"ortl-align-justify\"><p style=\"line-height: 115%; margin-bottom: 0in; text-align: justify;\"><span>Experience in the financial services industry&nbsp;</span></p></li><li class=\"ortl-align-justify\"><p style=\"line-height: 115%; margin-bottom: 0in; text-align: justify;\"><span>Strong knowledge of assets &amp; liabilities products as well as capital markets, portfolio management and investment products</span></p></li></ul> <ul style=\"list-style-type: disc;\"><li class=\"ortl-align-justify\"><p style=\"line-height: 115%; margin-bottom: 0in; text-align: justify;\"><span>Maintain and grow own existing client relationships</span></p></li><li class=\"ortl-align-justify\"><p style=\""
+  },
+  {
+   "title": "Director Event Mobility",
+   "location": "Director Event Mobility\n📣 Job Ad\nNew\n\nQiddiya Investment Company\n\nFull-time\n\n+10 years\n\nSaudi Arabia\n\nRemote Job\n4 days ago",
+   "url": "https://sabbar.com/en/jobs/r-director-event-mobility/id-988ded0d-09e4-4bfe-8683-0a593b36e89a",
+   "posted": "4 days ago",
+   "employer": "Sabbar",
+   "country": "",
+   "sector": "job_board",
+   "islamic": false,
+   "global_employer": true,
+   "key": "a9745f4e70fa64fa",
+   "score": 1,
+   "posted_iso": "2026-12-01",
+   "posted_raw": "4 days ago",
+   "first_seen": "2026-12-05",
+   "nationals_only": false,
+   "nationals_match": null,
+   "arabic_mandatory": false,
+   "arabic_match": null,
+   "detail_ok": true,
+   "excerpt": "Employers Find Jobs Blog العربية Register Employers Login > All Jobs > Director Event Mobility at Qiddiya Investment Company Director Event Mobility 📣 Job Ad in Qiddiya Investment Company4 days ago Apply Contract Type Full-time Workplace type Remote Location Saudi Arabia Job Description About the Role Qiddiya Investment Company is seeking a Director - Event Mobility to establish and lead integrated mobility planning for major events, festivals, sporting competitions, and entertainment activations across Qiddiya. This full-time role ensures the safe, efficient, and coordinated movement of all participants and users across venues, districts, and transport modes. The position acts as the City Operations mobility lead and coordination authority for major events, developing citywide standards, demand forecasts, and operational readiness arrangements, particularly for Qiddiya’s major events programme in 2028. Key Responsibilities Own the citywide Event Mobility plan, operating model, standards, and integrated planning calendar, with initial priorities aligned to the 2028 major-events programme. Establish governance, responsibility matrices, decision rights, approval gates, and escalation routes across relevant stakeholders. Lead integrated Event Mobility Plans from concept through readiness, live operations, demobilisation, and post-event review, ensuring alignment with venue and asset operators. Translate attendance profiles, session schedules, and venue capacities into demand for"
+  }
+ ]
+}
