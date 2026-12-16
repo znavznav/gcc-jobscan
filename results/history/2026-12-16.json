@@ -1,0 +1,32 @@
+{
+ "run_date": "2026-12-16",
+ "generated_at": "2026-12-16T13:07:49.805465+00:00",
+ "raw_jobs_seen": 3499,
+ "new_candidates": 1,
+ "excluded": [],
+ "candidates": [
+  {
+   "title": "Head of ESG International",
+   "location": "Abu Dhabi, United Arab Emirates, AE",
+   "url": "https://ehjd.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/fabCareers/job/3411",
+   "posted": "2026-12-16",
+   "detail_api": "https://ehjd.fa.em2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%223411%22,siteNumber=fabCareers",
+   "employer": "First Abu Dhabi Bank (FAB) - KSA",
+   "country": "Saudi Arabia",
+   "sector": "foreign_bank_branch",
+   "islamic": false,
+   "global_employer": true,
+   "key": "565bba7345514845",
+   "score": 1,
+   "posted_iso": "2026-12-16",
+   "posted_raw": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "nationals_only": false,
+   "nationals_match": null,
+   "arabic_mandatory": false,
+   "arabic_match": null,
+   "detail_ok": true,
+   "excerpt": "<p style=\"font-family: &quot;Segoe UI&quot;; font-size: 12pt; margin: 0in;\"><strong>JOB SUMMARY / INTRODUCTION</strong></p><p style=\"font-family: &quot;Segoe UI&quot;; font-size: 12pt; margin: 0in;\">&nbsp;</p><p style=\"font-family: &quot;Segoe UI&quot;; font-size: 10.5pt; margin: 0in;\">Head of ESG International is the senior executive accountable for setting the strategic direction, governance and delivery framework for ESG across FAB's international footprint. The role ensures that increasing and evolving sustainability, climate and ESG regulatory requirements are anticipated, interpreted and implemented consistently across international units, while maintaining alignment with Group strategy, risk appetite, policies and standards.</p><p style=\"font-family: &quot;Segoe UI&quot;; font-size: 10.5pt; margin: 0in;\">The role leads senior-level engagement with relevant regulators and supervisory authorities, working closely with country management, Legal, Risk, Compliance, Finance and business leadership to secure timely alignment and credible implementation.</p><p style=\"font-family: &quot;Segoe UI&quot;; font-size: 10.5pt; margin: 0in;\">Equally, the role is accountable for translating ESG into commercial value by partnering with international businesses to make the right sustainable finance and transition-related product suite available, build frontline capability, engage priority clients on their transition journeys and leverage FAB's Group experience to originate financing, adv"
+  }
+ ]
+}
