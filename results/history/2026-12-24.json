@@ -1,0 +1,82 @@
+{
+ "run_date": "2026-12-24",
+ "generated_at": "2026-12-24T08:14:22.626611+00:00",
+ "raw_jobs_seen": 2951,
+ "new_candidates": 3,
+ "excluded": [
+  {
+   "title": "Unit Head - Program & Project Management Delivery",
+   "employer": "Abu Dhabi Islamic Bank (ADIB)",
+   "url": "https://hciq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5053",
+   "why": "UAE National"
+  }
+ ],
+ "candidates": [
+  {
+   "title": "Regional Alliance Director - Middle East",
+   "location": "Regional Alliance Director - Middle East\nApply now\n Save",
+   "url": "https://www.efinancialcareers.com/jobs-United_Arab_Emirates-Dubai-Regional_Alliance_Director_-_Middle_East.id25110845",
+   "posted": null,
+   "employer": "eFinancialCareers",
+   "country": "",
+   "sector": "job_board",
+   "islamic": false,
+   "global_employer": true,
+   "key": "ce911773e6a1c4bc",
+   "score": 3,
+   "posted_iso": null,
+   "posted_raw": null,
+   "first_seen": "2026-12-24",
+   "nationals_only": false,
+   "nationals_match": null,
+   "arabic_mandatory": false,
+   "arabic_match": null,
+   "detail_ok": true,
+   "excerpt": "Jobs News Community Companies Insights Sign in / Register For Recruiters Regional Alliance Director - Middle East CloudPay, Inc. Dubai, United Arab Emirates Apply now Save Posted 3 hours ago Permanent Competitive Regional Alliance Director - Middle East About this job opportunity Our Vision To be the world's most trusted global payroll partner, simplifying pay for all employees. Our Mission Empowering global workforces with seamless, compliant, and innovative payroll and payment solutions, enabling businesses to thrive in a connected world. Our People Our fundamental beliefs at CloudPay are built on core values of professionalism, passion, empowerment, innovation, and teamwork. We value our employees and strive to create a great workplace where everyone is valued, heard, inspired, and encouraged to bring their authentic selves to work. We're committed to providing an excellent employee experience through fulfilling projects, empowerment to make a difference, and an environment that inspires innovation. What makes this role exciting As part of CloudPay's global growth strategy, we are expanding into the Middle East, APAC and LATAM through an alliance-led go-to-market model. Building strong regional partner ecosystems is fundamental to expanding our market reach, generating incremental pipeline and accelerating revenue growth, and there is a clear gap to fill: our existing Oracle implementor engagement does not yet cover these regions, and Workday sales engagement outside North"
+  },
+  {
+   "title": "Business Development Manager",
+   "location": "Business Development Manager\n📣 Job Ad\nNew\n\nRidaa Al Misk Trading Company\n\nFull-time\n\n2-5 years\n\nJeddah\n\nabout 23 hours ago",
+   "url": "https://sabbar.com/en/jobs/c-jeddah-r-business-development-manager/id-c0667bb7-1f80-423f-80b5-c80b2d03b269",
+   "posted": "23 hours ago",
+   "employer": "Sabbar",
+   "country": "",
+   "sector": "job_board",
+   "islamic": false,
+   "global_employer": true,
+   "key": "de1511afe49e1da1",
+   "score": 1,
+   "posted_iso": "2026-12-24",
+   "posted_raw": "23 hours ago",
+   "first_seen": "2026-12-24",
+   "nationals_only": false,
+   "nationals_match": null,
+   "arabic_mandatory": false,
+   "arabic_match": null,
+   "detail_ok": true,
+   "excerpt": "Employers Find Jobs Blog العربية Register Employers Login > All Jobs > Jeddah > Business Development Manager > Business Development Manager at Ridaa Al Misk Trading Company Business Development Manager 📣 Job Ad in Ridaa Al Misk Trading Company1 day ago Apply Contract Type Full-time Workplace type On-site Location Jeddah Job Description About the Role Ridaa Al Misk Trading Company, a leading Saudi manufacturer of uniforms and professional clothing, is seeking a dedicated Business Development Manager for its operations in Jeddah. This full-time, in-person role is essential for driving expansion plans across both government and private sectors, focusing on business development and contract security. Candidates with a strong background in client acquisition and sales conversion are encouraged to apply. Target Background and Experience The position requires 2 to 5 years of experience in B2B sales and client acquisition. The company welcomes applicants with previous professional experience in a range of related titles, including Sales Representative, Sales Executive, Senior Sales Executive, Business Development Executive, Key Account Manager, Sales Manager, and Business Development Manager. The final job title, level of responsibilities, and financial benefits will be determined based on the candidate's verified experience, qualifications, and previous sales achievements. Responsibilities Attract new clients from both government and private sectors. Develop business opportunities a"
+  },
+  {
+   "title": "A Ant Group · 6h ago Business Development Manager-Dubai",
+   "location": "A Ant Group · 6h ago Business Development Manager-Dubai",
+   "url": "https://jobxdubai.com/jobs/li-4504946714-business-development-manager-dubai",
+   "posted": null,
+   "employer": "JobXDubai",
+   "country": "",
+   "sector": "job_board",
+   "islamic": false,
+   "global_employer": true,
+   "key": "20496d51bc7649f5",
+   "score": 1,
+   "posted_iso": null,
+   "posted_raw": null,
+   "first_seen": "2026-12-24",
+   "nationals_only": false,
+   "nationals_match": null,
+   "arabic_mandatory": false,
+   "arabic_match": null,
+   "detail_ok": true,
+   "excerpt": "jobxdubai.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6ee26debad91400 Performance and Security by Cloudflare Privacy"
+  }
+ ]
+}
